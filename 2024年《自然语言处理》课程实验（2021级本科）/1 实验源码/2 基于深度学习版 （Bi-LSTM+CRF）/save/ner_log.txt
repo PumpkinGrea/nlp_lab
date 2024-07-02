@@ -1,0 +1,74 @@
+2024-0701 18:25:03 DEBUG    word_embeds.weight: torch.Size([4624, 100]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.weight_ih_l0: torch.Size([400, 100]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.weight_hh_l0: torch.Size([400, 100]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.bias_ih_l0: torch.Size([400]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.bias_hh_l0: torch.Size([400]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.weight_ih_l0_reverse: torch.Size([400, 100]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.weight_hh_l0_reverse: torch.Size([400, 100]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.bias_ih_l0_reverse: torch.Size([400]), require_grad=True
+2024-0701 18:25:03 DEBUG    lstm.bias_hh_l0_reverse: torch.Size([400]), require_grad=True
+2024-0701 18:25:03 DEBUG    hidden2tag.weight: torch.Size([21, 200]), require_grad=True
+2024-0701 18:25:03 DEBUG    hidden2tag.bias: torch.Size([21]), require_grad=True
+2024-0701 18:25:03 DEBUG    crf.start_transitions: torch.Size([21]), require_grad=True
+2024-0701 18:25:03 DEBUG    crf.end_transitions: torch.Size([21]), require_grad=True
+2024-0701 18:25:03 DEBUG    crf.transitions: torch.Size([21, 21]), require_grad=True
+2024-0701 18:35:25 DEBUG    epoch 0-step 100 loss: 23.138202
+2024-0701 18:44:47 DEBUG    epoch 0-step 200 loss: 7.235068
+2024-0701 18:51:33 INFO     precision: 0.870918
+2024-0701 18:51:33 INFO     recall: 0.768176
+2024-0701 18:51:33 INFO     fscore: 0.816327
+2024-0701 18:51:33 INFO     model has been saved in  ./save/ner_model_epoch0.pkl
+2024-0701 18:59:48 DEBUG    epoch 1-step 100 loss: 3.323664
+2024-0701 19:08:12 DEBUG    epoch 1-step 200 loss: 2.583543
+2024-0701 19:13:33 INFO     precision: 0.911605
+2024-0701 19:13:33 INFO     recall: 0.844079
+2024-0701 19:13:33 INFO     fscore: 0.876543
+2024-0701 19:13:33 INFO     model has been saved in  ./save/ner_model_epoch1.pkl
+2024-0701 19:22:32 DEBUG    epoch 2-step 100 loss: 1.625720
+2024-0701 19:30:02 DEBUG    epoch 2-step 200 loss: 1.519255
+2024-0701 19:35:54 INFO     precision: 0.922814
+2024-0701 19:35:54 INFO     recall: 0.863740
+2024-0701 19:35:54 INFO     fscore: 0.892300
+2024-0701 19:35:54 INFO     model has been saved in  ./save/ner_model_epoch2.pkl
+2024-0701 19:44:33 DEBUG    epoch 3-step 100 loss: 1.028956
+2024-0701 19:51:55 DEBUG    epoch 3-step 200 loss: 1.026775
+2024-0701 19:58:36 INFO     precision: 0.933976
+2024-0701 20:15:24 INFO     recall: 0.886145
+2024-0701 20:15:24 INFO     fscore: 0.909432
+2024-0701 20:15:24 INFO     model has been saved in  ./save/ner_model_epoch3.pkl
+2024-0701 20:23:07 DEBUG    epoch 4-step 100 loss: 0.665674
+2024-0701 20:33:08 DEBUG    epoch 4-step 200 loss: 0.679398
+2024-0701 20:41:02 INFO     precision: 0.915970
+2024-0701 20:51:30 INFO     recall: 0.902149
+2024-0701 20:51:30 INFO     fscore: 0.909007
+2024-0701 20:51:30 INFO     model has been saved in  ./save/ner_model_epoch4.pkl
+2024-0701 20:59:05 DEBUG    epoch 5-step 100 loss: 0.562802
+2024-0701 21:09:33 DEBUG    epoch 5-step 200 loss: 0.500243
+2024-0701 21:15:36 INFO     precision: 0.929044
+2024-0701 21:15:36 INFO     recall: 0.898034
+2024-0701 21:15:36 INFO     fscore: 0.913276
+2024-0701 21:15:36 INFO     model has been saved in  ./save/ner_model_epoch5.pkl
+2024-0701 21:23:48 DEBUG    epoch 6-step 100 loss: 0.347978
+2024-0701 21:31:10 DEBUG    epoch 6-step 200 loss: 0.357425
+2024-0701 21:37:31 INFO     precision: 0.928704
+2024-0701 21:37:31 INFO     recall: 0.917238
+2024-0701 21:37:31 INFO     fscore: 0.922935
+2024-0701 21:37:31 INFO     model has been saved in  ./save/ner_model_epoch6.pkl
+2024-0701 21:45:28 DEBUG    epoch 7-step 100 loss: 0.239790
+2024-0701 21:53:06 DEBUG    epoch 7-step 200 loss: 0.265764
+2024-0701 22:00:10 INFO     precision: 0.944878
+2024-0701 22:00:10 INFO     recall: 0.885688
+2024-0701 22:00:10 INFO     fscore: 0.914326
+2024-0701 22:00:10 INFO     model has been saved in  ./save/ner_model_epoch7.pkl
+2024-0701 22:08:06 DEBUG    epoch 8-step 100 loss: 0.318160
+2024-0701 22:16:32 DEBUG    epoch 8-step 200 loss: 0.251175
+2024-0701 22:23:15 INFO     precision: 0.916364
+2024-0701 22:23:15 INFO     recall: 0.921811
+2024-0701 22:23:15 INFO     fscore: 0.919079
+2024-0701 22:23:15 INFO     model has been saved in  ./save/ner_model_epoch8.pkl
+2024-0701 22:32:58 DEBUG    epoch 9-step 100 loss: 0.178029
+2024-0701 22:42:31 DEBUG    epoch 9-step 200 loss: 0.183548
+2024-0701 22:49:18 INFO     precision: 0.928307
+2024-0701 22:49:18 INFO     recall: 0.917695
+2024-0701 22:49:18 INFO     fscore: 0.922971
+2024-0701 22:49:18 INFO     model has been saved in  ./save/ner_model_epoch9.pkl

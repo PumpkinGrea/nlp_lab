@@ -1,0 +1,114 @@
+2024-0624 11:28:24 DEBUG    word_embeds.weight: torch.Size([5168, 100]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.weight_ih_l0: torch.Size([400, 100]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.weight_hh_l0: torch.Size([400, 100]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.bias_ih_l0: torch.Size([400]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.bias_hh_l0: torch.Size([400]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.weight_ih_l0_reverse: torch.Size([400, 100]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.weight_hh_l0_reverse: torch.Size([400, 100]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.bias_ih_l0_reverse: torch.Size([400]), require_grad=True
+2024-0624 11:28:24 DEBUG    lstm.bias_hh_l0_reverse: torch.Size([400]), require_grad=True
+2024-0624 11:28:24 DEBUG    hidden2tag.weight: torch.Size([4, 200]), require_grad=True
+2024-0624 11:28:24 DEBUG    hidden2tag.bias: torch.Size([4]), require_grad=True
+2024-0624 11:28:24 DEBUG    crf.start_transitions: torch.Size([4]), require_grad=True
+2024-0624 11:28:24 DEBUG    crf.end_transitions: torch.Size([4]), require_grad=True
+2024-0624 11:28:24 DEBUG    crf.transitions: torch.Size([4, 4]), require_grad=True
+2024-0624 11:34:28 DEBUG    epoch 0-step 100 loss: 24.767078
+2024-0624 11:42:23 DEBUG    epoch 0-step 200 loss: 12.232593
+2024-0624 11:48:56 DEBUG    epoch 0-step 300 loss: 9.069058
+2024-0624 11:55:37 DEBUG    epoch 0-step 400 loss: 7.353927
+2024-0624 12:02:41 DEBUG    epoch 0-step 500 loss: 6.291617
+2024-0624 12:11:11 DEBUG    epoch 0-step 600 loss: 5.542197
+2024-0624 12:12:09 INFO     precision: 0.923277
+2024-0624 12:12:09 INFO     recall: 0.920542
+2024-0624 12:12:09 INFO     fscore: 0.921907
+2024-0624 12:12:09 INFO     model has been saved in  ./save/model_epoch0.pkl
+2024-0624 12:19:12 DEBUG    epoch 1-step 100 loss: 4.370541
+2024-0624 12:25:47 DEBUG    epoch 1-step 200 loss: 4.084842
+2024-0624 12:32:33 DEBUG    epoch 1-step 300 loss: 3.939207
+2024-0624 12:39:18 DEBUG    epoch 1-step 400 loss: 3.841960
+2024-0624 12:46:00 DEBUG    epoch 1-step 500 loss: 3.658453
+2024-0624 12:52:14 DEBUG    epoch 1-step 600 loss: 3.480013
+2024-0624 12:52:59 INFO     precision: 0.943891
+2024-0624 12:52:59 INFO     recall: 0.939907
+2024-0624 12:52:59 INFO     fscore: 0.941895
+2024-0624 12:52:59 INFO     model has been saved in  ./save/model_epoch1.pkl
+2024-0624 12:59:13 DEBUG    epoch 2-step 100 loss: 2.632551
+2024-0624 13:09:47 DEBUG    epoch 2-step 200 loss: 2.577289
+2024-0624 13:15:58 DEBUG    epoch 2-step 300 loss: 2.631671
+2024-0624 13:30:04 DEBUG    epoch 2-step 400 loss: 2.672603
+2024-0624 13:37:15 DEBUG    epoch 2-step 500 loss: 2.684976
+2024-0624 13:53:05 DEBUG    epoch 2-step 600 loss: 2.667524
+2024-0624 13:53:48 INFO     precision: 0.946674
+2024-0624 13:53:48 INFO     recall: 0.945868
+2024-0624 13:53:48 INFO     fscore: 0.946271
+2024-0624 13:53:48 INFO     model has been saved in  ./save/model_epoch2.pkl
+2024-0624 13:59:52 DEBUG    epoch 3-step 100 loss: 1.944995
+2024-0624 14:07:08 DEBUG    epoch 3-step 200 loss: 1.970986
+2024-0624 14:13:16 DEBUG    epoch 3-step 300 loss: 1.960171
+2024-0624 14:19:33 DEBUG    epoch 3-step 400 loss: 2.079709
+2024-0624 14:26:56 DEBUG    epoch 3-step 500 loss: 2.118436
+2024-0624 14:33:40 DEBUG    epoch 3-step 600 loss: 2.128140
+2024-0624 14:34:40 INFO     precision: 0.952657
+2024-0624 14:34:40 INFO     recall: 0.950681
+2024-0624 14:34:40 INFO     fscore: 0.951668
+2024-0624 14:34:40 INFO     model has been saved in  ./save/model_epoch3.pkl
+2024-0624 14:41:00 DEBUG    epoch 4-step 100 loss: 1.498510
+2024-0624 14:47:27 DEBUG    epoch 4-step 200 loss: 1.477765
+2024-0624 14:54:29 DEBUG    epoch 4-step 300 loss: 1.623445
+2024-0624 15:01:03 DEBUG    epoch 4-step 400 loss: 1.778758
+2024-0624 15:07:41 DEBUG    epoch 4-step 500 loss: 1.815973
+2024-0624 15:13:54 DEBUG    epoch 4-step 600 loss: 1.831289
+2024-0624 15:14:41 INFO     precision: 0.954270
+2024-0624 15:14:41 INFO     recall: 0.951903
+2024-0624 15:14:41 INFO     fscore: 0.953085
+2024-0624 15:14:41 INFO     model has been saved in  ./save/model_epoch4.pkl
+2024-0624 15:21:09 DEBUG    epoch 5-step 100 loss: 1.250820
+2024-0624 15:27:34 DEBUG    epoch 5-step 200 loss: 1.320489
+2024-0624 15:33:39 DEBUG    epoch 5-step 300 loss: 1.410295
+2024-0624 15:40:11 DEBUG    epoch 5-step 400 loss: 1.477602
+2024-0624 15:52:43 DEBUG    epoch 5-step 500 loss: 1.563710
+2024-0624 15:59:00 DEBUG    epoch 5-step 600 loss: 1.574963
+2024-0624 15:59:50 INFO     precision: 0.956147
+2024-0624 15:59:50 INFO     recall: 0.953421
+2024-0624 15:59:50 INFO     fscore: 0.954782
+2024-0624 15:59:50 INFO     model has been saved in  ./save/model_epoch5.pkl
+2024-0624 16:06:19 DEBUG    epoch 6-step 100 loss: 1.088083
+2024-0624 16:12:49 DEBUG    epoch 6-step 200 loss: 1.172430
+2024-0624 16:18:39 DEBUG    epoch 6-step 300 loss: 1.238289
+2024-0624 16:24:31 DEBUG    epoch 6-step 400 loss: 1.322178
+2024-0624 16:31:03 DEBUG    epoch 6-step 500 loss: 1.372630
+2024-0624 16:40:30 DEBUG    epoch 6-step 600 loss: 1.438042
+2024-0624 16:41:29 INFO     precision: 0.953687
+2024-0624 16:41:29 INFO     recall: 0.953051
+2024-0624 16:41:29 INFO     fscore: 0.953369
+2024-0624 16:41:29 INFO     model has been saved in  ./save/model_epoch6.pkl
+2024-0624 16:48:01 DEBUG    epoch 7-step 100 loss: 0.989574
+2024-0624 16:55:17 DEBUG    epoch 7-step 200 loss: 1.035271
+2024-0624 17:02:07 DEBUG    epoch 7-step 300 loss: 1.107664
+2024-0624 17:08:23 DEBUG    epoch 7-step 400 loss: 1.183067
+2024-0624 17:14:12 DEBUG    epoch 7-step 500 loss: 1.255574
+2024-0624 17:20:10 DEBUG    epoch 7-step 600 loss: 1.323798
+2024-0624 17:21:10 INFO     precision: 0.953477
+2024-0624 17:21:10 INFO     recall: 0.949311
+2024-0624 17:21:10 INFO     fscore: 0.951390
+2024-0624 17:21:10 INFO     model has been saved in  ./save/model_epoch7.pkl
+2024-0624 17:27:03 DEBUG    epoch 8-step 100 loss: 0.908947
+2024-0624 17:33:50 DEBUG    epoch 8-step 200 loss: 0.963720
+2024-0624 17:40:08 DEBUG    epoch 8-step 300 loss: 1.014923
+2024-0624 17:46:30 DEBUG    epoch 8-step 400 loss: 1.104879
+2024-0624 17:53:14 DEBUG    epoch 8-step 500 loss: 1.140153
+2024-0624 18:00:10 DEBUG    epoch 8-step 600 loss: 1.232900
+2024-0624 18:00:58 INFO     precision: 0.956160
+2024-0624 18:00:58 INFO     recall: 0.953717
+2024-0624 18:00:58 INFO     fscore: 0.954937
+2024-0624 18:00:58 INFO     model has been saved in  ./save/model_epoch8.pkl
+2024-0624 18:08:17 DEBUG    epoch 9-step 100 loss: 0.856515
+2024-0624 18:14:39 DEBUG    epoch 9-step 200 loss: 0.905135
+2024-0624 18:20:53 DEBUG    epoch 9-step 300 loss: 0.981047
+2024-0624 18:28:10 DEBUG    epoch 9-step 400 loss: 1.037875
+2024-0624 18:34:42 DEBUG    epoch 9-step 500 loss: 1.137546
+2024-0624 18:41:24 DEBUG    epoch 9-step 600 loss: 1.162724
+2024-0624 18:42:35 INFO     precision: 0.955398
+2024-0624 18:42:35 INFO     recall: 0.954125
+2024-0624 18:42:35 INFO     fscore: 0.954761
+2024-0624 18:42:35 INFO     model has been saved in  ./save/model_epoch9.pkl
